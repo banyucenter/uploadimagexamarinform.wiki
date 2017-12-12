@@ -1,0 +1,1 @@
+Please instal nuget [plugin media](https://github.com/jamesmontemagno/MediaPlugin) and [microsoft http](https://www.nuget.org/packages/Microsoft.Net.Http/)
